@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ImageObject",
+  "caption": "An advertisement for Crate & Barrel's 1600+ new fall arrivals, featuring a modern dining room with furniture and decor.",
+  "mentions": [
+    {
+      "@type": "Organization",
+      "name": "Crate & Barrel",
+      "url": "https://www.crateandbarrel.com/"
+    },
+    {
+      "@type": "Event",
+      "name": "Fall New Arrivals Launch",
+      "description": "Introduction of over 1600 new products for the fall season by Crate & Barrel.",
+      "about": {
+        "@type": "CollectionPage",
+        "name": "Crate & Barrel Fall Collection"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Dining Room with Scenic View",
+      "description": "An interior dining room with large windows overlooking a natural, mountainous or hilly landscape, featuring modern-rustic architecture with exposed wooden beams."
+    },
+    {
+      "@type": "Product",
+      "name": "Wooden Dining Table",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Furniture"
+    },
+    {
+      "@type": "Product",
+      "name": "Upholstered Slipcover Dining Chair",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Furniture",
+      "color": "Light Beige"
+    },
+    {
+      "@type": "Product",
+      "name": "Textured Wood Dining Chair (Boucle/Sherpa)",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Furniture",
+      "material": "Wood, Fabric"
+    },
+    {
+      "@type": "Product",
+      "name": "Modern Globe Chandelier",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Lighting"
+    },
+    {
+      "@type": "Product",
+      "name": "Large Textured Vase",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Home Decor"
+    },
+    {
+      "@type": "Product",
+      "name": "Autumn Foliage Arrangement",
+      "category": "Home Decor",
+      "description": "Branches with orange and red leaves in a vase."
+    },
+    {
+      "@type": "Product",
+      "name": "Decorative Serving Bowl",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Tableware, Home Decor"
+    },
+    {
+      "@type": "Product",
+      "name": "Area Rug",
+      "brand": {
+        "@type": "Organization",
+        "name": "Crate & Barrel"
+      },
+      "category": "Home Decor"
+    }
+  ],
+  "metrics": {
+    "input_tokens": 332,
+    "output_tokens": 720,
+    "estimated_cost_usd": 0.0019,
+    "timings_seconds": {
+      "upload": 3.44,
+      "file_processing": 0.4,
+      "inference": 22.21,
+      "text_extraction": 0.0,
+      "json_parsing": 0.0,
+      "total_execution": 26.11
+    }
+  }
+}
